@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-[#282a36] text-[#f8f8f2];
+}
+
+/* Custom Dracula theme classes */
+.bg-dracula {
+  background-color: #282a36;
+}
+.text-dracula-foreground {
+  color: #f8f8f2;
+}
+.bg-dracula-box {
+  background-color: #44475a;
+}
+.text-dracula-purple {
+  color: #bd93f9;
+}
+.text-dracula-cyan {
+  color: #8be9fd;
+}
+.text-dracula-green {
+  color: #50fa7b;
+}
+.text-dracula-pink {
+  color: #ff79c6;
+}
+.text-dracula-orange {
+  color: #ffb86c;
+}
+.text-dracula-yellow {
+  color: #f1fa8c;
+}
